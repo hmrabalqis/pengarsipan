@@ -1,3 +1,5 @@
+"use client";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-slate-900 text-white flex flex-col justify-between p-8 font-sans">
@@ -56,8 +58,8 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="text-center text-slate-500 text-sm py-6 border-t border-slate-800 max-w-5xl w-full mx-auto mt-10">
-        <p>© {new Date().getFullYear()} Praktikum Web - ujian semister</p>
+      <footer className="text-center text-slate-500 text-sm py-6 border-t border-slate-800 max-w-5xl w-full mx-auto">
+        <p>© 2026 Praktikum Web - ujian semister</p>
       </footer>
     </main>
   );
